@@ -1,0 +1,10 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # لو الملف أو الفولدر مش موجود
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+
+    # وجّه كل الطلبات لـ index.html
+    RewriteRule ^ index.html [L]
+</IfModule>
